@@ -1,0 +1,18 @@
+{
+  "name": "propspace",
+  "version": "1.0.0",
+  "description": "PropSpace full-stack property listing app",
+  "main": "server/app.js",
+  "scripts": {
+    "start": "node server/app.js",
+    "dev": "node server/app.js"
+  },
+  "keywords": [
+    "property",
+    "listing",
+    "auth",
+    "full-stack"
+  ],
+  "author": "",
+  "license": "ISC"
+}
